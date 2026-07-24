@@ -15,6 +15,50 @@ enum class Action
 	Defense,
 };
 
+Action allyAction = Action::Attack;
+Action enemyAction = Action::Defense;
+
+void battleAction(Character& ally, Character& enemy)
+{
+	if (allyAction == Action::Attack && enemyAction == Action::Attack)
+	{
+	}
+	else if (allyAction == Action::Defense && enemyAction == Action::Attack)
+	{
+	}
+	else if (allyAction == Action::Attack && enemyAction == Action::Defense)
+	{
+	}
+	else if (allyAction == Action::Defense && enemyAction == Action::Defense)
+	{
+	}
+}
+
+class Faction
+{
+private:
+	string name;
+	int power;
+public:
+	Faction(string n, int p) : name(n), power(p) {};
+	void reducePower(int amount)
+	{
+		power -= amount;
+	}
+	bool isDefeated() const
+	{
+		return power <= 0;
+	}
+	int getPower() const
+	{
+		return power;
+	}
+	string getName() const
+	{
+		return name;
+	}
+};
+
 
 
 int main()

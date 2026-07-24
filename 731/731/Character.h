@@ -12,14 +12,11 @@ class Character
 {
 protected:
 	string name;
-	int hp;
 	int attackPower;
 	CharacterType type;
 public:
 
-	Character(string n, int h, int a, CharacterType t);
-	void takeDamage(int damage);
-	bool isAlive() const;
+	Character(string n, int a, CharacterType t);
 	CharacterType getType() const;
 	string getName() const;
 	virtual void attack(Character& target);

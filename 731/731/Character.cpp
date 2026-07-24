@@ -3,17 +3,8 @@
 
 using namespace std;
 
-Character::Character(string n, int h, int a, CharacterType t) : name(n), hp(h), attackPower(a), type(t) {}	
+Character::Character(string n, int a, CharacterType t) : name(n), attackPower(a), type(t) {}	
 
-void Character::takeDamage(int damage)
-{
-	hp -= damage;
-}
-
-bool Character::isAlive() const
-{
-	return hp > 0;
-}
 
 CharacterType Character::getType() const
 {
@@ -28,5 +19,4 @@ string Character::getName() const
 void Character::attack(Character& target)
 {
 	cout << name << " attacks " << target.getName() << "  " << attackPower << " damage" << endl;
-	target.takeDamage(attackPower);
 }
