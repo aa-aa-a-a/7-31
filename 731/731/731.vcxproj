@@ -125,12 +125,14 @@
   <ItemGroup>
     <ClCompile Include="731.cpp" />
     <ClCompile Include="Character.cpp" />
+    <ClCompile Include="Faction.cpp" />
     <ClCompile Include="Mage.cpp" />
     <ClCompile Include="Summoner.cpp" />
     <ClCompile Include="Swordsman.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Character.h" />
+    <ClInclude Include="Faction.h" />
     <ClInclude Include="Mage.h" />
     <ClInclude Include="Summoner.h" />
     <ClInclude Include="Swordsman.h" />

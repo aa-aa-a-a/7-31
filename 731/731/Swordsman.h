@@ -5,6 +5,6 @@
 class Swordsman : public Character
 {
 public:
-	Swordsman(string n, int h, int a);
+	Swordsman(string n, int a);
 	void attack(Character& target) override;
 };

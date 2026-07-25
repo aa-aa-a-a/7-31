@@ -6,6 +6,7 @@
 #include "Swordsman.h"
 #include "Mage.h"
 #include "Summoner.h"
+#include"Faction.h"
 
 using namespace std;
 
@@ -34,30 +35,7 @@ void battleAction(Character& ally, Character& enemy)
 	}
 }
 
-class Faction
-{
-private:
-	string name;
-	int power;
-public:
-	Faction(string n, int p) : name(n), power(p) {};
-	void reducePower(int amount)
-	{
-		power -= amount;
-	}
-	bool isDefeated() const
-	{
-		return power <= 0;
-	}
-	int getPower() const
-	{
-		return power;
-	}
-	string getName() const
-	{
-		return name;
-	}
-};
+
 
 
 

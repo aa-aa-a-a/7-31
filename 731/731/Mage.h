@@ -4,6 +4,6 @@
 class Mage : public Character
 {
 public:
-	Mage(string n, int h, int a);
+	Mage(string n, int a);
 	void attack(Character& target) override;
 };

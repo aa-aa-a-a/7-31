@@ -1,0 +1,25 @@
+#pragma once
+#include"Faction.h"
+
+Faction::Faction(string n , int p) : name(n),power(p){}
+
+void Faction::reducePower(int amount)
+{
+	power -= amount;
+}
+bool Faction::isDefeated()const
+{
+	power <= 0;
+}
+int Faction::getPower()const
+{
+	return power;
+}
+string Faction::getName()const
+{
+	return name;
+}
+void Faction::addMember(unique_ptr<Character>)
+{
+
+}

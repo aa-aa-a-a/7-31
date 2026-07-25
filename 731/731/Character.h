@@ -15,7 +15,6 @@ protected:
 	int attackPower;
 	CharacterType type;
 public:
-
 	Character(string n, int a, CharacterType t);
 	CharacterType getType() const;
 	string getName() const;
