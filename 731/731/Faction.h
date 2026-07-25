@@ -19,5 +19,5 @@ public:
 	int getPower() const;
 	string getName() const;
 
-	void addMember(unique_ptr<Character>);
+	void addMember(unique_ptr<Character>  c);
 };

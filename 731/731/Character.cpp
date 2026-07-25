@@ -26,3 +26,8 @@ void Character::attack(Character& target)
 {
 	cout << name << " attacks " << target.getName() << "  " << attackPower << " damage" << endl;
 }
+
+int Character::getAttackPower() const
+{
+	return attackPower;
+}

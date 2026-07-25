@@ -19,21 +19,22 @@ enum class Action
 Action allyAction = Action::Attack;
 Action enemyAction = Action::Defense;
 
-void battleAction(Character& ally, Character& enemy)
+void battleAction(Faction& allyFaction,Faction& enemyFaction,Character& allyChar,Character& enemyChar,Action allyAction,Action enemyAction)
 {
-	if (allyAction == Action::Attack && enemyAction == Action::Attack)
+	if (allyChar.getAttackPower() > enemyChar.getAttackPower())
 	{
+		enemyFaction.reducePower(allyChar.getAttackPower());
 	}
-	else if (allyAction == Action::Defense && enemyAction == Action::Attack)
+	else if (allyChar.getAttackPower() < enemyChar.getAttackPower())
 	{
+		allyFaction.reducePower(enemyChar.getAttackPower());
 	}
-	else if (allyAction == Action::Attack && enemyAction == Action::Defense)
+	else
 	{
-	}
-	else if (allyAction == Action::Defense && enemyAction == Action::Defense)
-	{
+		cout << "ドロー" << endl;
 	}
 }
+
 
 
 

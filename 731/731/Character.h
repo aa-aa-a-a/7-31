@@ -19,4 +19,6 @@ public:
 	CharacterType getType() const;
 	string getName() const;
 	virtual void attack(Character& target);
+	int getAttackPower() const;
+
 };
