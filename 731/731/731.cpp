@@ -19,24 +19,87 @@ enum class Action
 Action allyAction = Action::Attack;
 Action enemyAction = Action::Defense;
 
-void battleAction(Faction& allyFaction,Faction& enemyFaction,Character& allyChar,Character& enemyChar,Action allyAction,Action enemyAction)
+void AttackDefense(Faction& atackingFaction, Faction& defendingFaction, Character& attackingCharacter, Character& defendingCharacter)
 {
-	if (allyChar.getAttackPower() > enemyChar.getAttackPower())
+	CharacterType attackerType = attackingCharacter.getType();
+	CharacterType defenderType = defendingCharacter.getType();
+
+	switch (attackerType)
 	{
-		enemyFaction.reducePower(allyChar.getAttackPower());
-	}
-	else if (allyChar.getAttackPower() < enemyChar.getAttackPower())
-	{
-		allyFaction.reducePower(enemyChar.getAttackPower());
-	}
-	else
-	{
-		cout << "ドロー" << endl;
+	case CharacterType::swordsman:
+		switch (defenderType)
+		{
+		case CharacterType::swordsman:
+			cout << "ドロー！" << endl;
+			break;
+		case CharacterType::mage:
+			cout << "カウンター！" << endl;
+			break;
+		case CharacterType::summoner:
+			cout << "クリティカル！" << endl;
+			break;
+		}
+		break;
+	case CharacterType::mage:
+		switch (defenderType)
+		{
+		case CharacterType::swordsman:
+			cout << "クリティカル！" << endl;
+			break;
+		case CharacterType::mage:
+			cout << "ドロー！" << endl;
+			break;
+		case CharacterType::summoner:
+			cout << "カウンター！" << endl;
+			break;
+		}
+		break;
+	case CharacterType::summoner:
+		switch (defenderType)
+		{
+		case CharacterType::swordsman:
+			cout << "カウンター！" << endl;
+			break;
+		case CharacterType::mage:
+			cout << "クリティカル！" << endl;
+			break;
+		case CharacterType::summoner:
+			cout << "ドロー！" << endl;
+			break;
+		}
+		break;
 	}
 }
 
-
-
+void battleAction(Faction& allyFaction,Faction& enemyFaction,Character& allyChar,Character& enemyChar,Action allyAction,Action enemyAction)
+{
+	
+	if (allyAction == Action::Attack && enemyAction == Action::Attack)
+	{
+		if (allyChar.getAttackPower() > enemyChar.getAttackPower())
+		{
+			enemyFaction.reducePower(allyChar.getAttackPower());
+		}
+		else if (allyChar.getAttackPower() < enemyChar.getAttackPower())
+		{
+			allyFaction.reducePower(enemyChar.getAttackPower());
+		}
+		else
+		{
+			cout << "ドロー！" << endl;
+		}
+		
+	}
+	else if (allyAction == Action::Attack && enemyAction == Action::Defense)
+	{
+		AttackDefense(allyFaction, enemyFaction, allyChar, enemyChar);
+	}
+	else if (allyAction == Action::Defense && enemyAction == Action::Attack)
+	{
+		AttackDefense(enemyFaction, allyFaction, enemyChar, allyChar);
+	}
+	else{}
+}
 
 
 
