@@ -16,10 +16,7 @@ enum class Action
 	Defense,
 };
 
-Action allyAction = Action::Attack;
-Action enemyAction = Action::Defense;
-
-void AttackDefense(Faction& atackingFaction, Faction& defendingFaction, Character& attackingCharacter, Character& defendingCharacter)
+void AttackDefense(Faction& attackingFaction, Faction& defendingFaction, Character& attackingCharacter, Character& defendingCharacter)
 {
 	CharacterType attackerType = attackingCharacter.getType();
 	CharacterType defenderType = defendingCharacter.getType();
@@ -33,9 +30,11 @@ void AttackDefense(Faction& atackingFaction, Faction& defendingFaction, Characte
 			cout << "ドロー！" << endl;
 			break;
 		case CharacterType::mage:
+			attackingFaction.reducePower(attackingCharacter.getAttackPower() * 2);
 			cout << "カウンター！" << endl;
 			break;
 		case CharacterType::summoner:
+			defendingFaction.reducePower(attackingCharacter.getAttackPower() * 2);
 			cout << "クリティカル！" << endl;
 			break;
 		}
@@ -44,12 +43,14 @@ void AttackDefense(Faction& atackingFaction, Faction& defendingFaction, Characte
 		switch (defenderType)
 		{
 		case CharacterType::swordsman:
+			defendingFaction.reducePower(attackingCharacter.getAttackPower() * 2);
 			cout << "クリティカル！" << endl;
 			break;
 		case CharacterType::mage:
 			cout << "ドロー！" << endl;
 			break;
 		case CharacterType::summoner:
+			attackingFaction.reducePower(attackingCharacter.getAttackPower() * 2);
 			cout << "カウンター！" << endl;
 			break;
 		}
@@ -58,9 +59,11 @@ void AttackDefense(Faction& atackingFaction, Faction& defendingFaction, Characte
 		switch (defenderType)
 		{
 		case CharacterType::swordsman:
+			attackingFaction.reducePower(attackingCharacter.getAttackPower() * 2);
 			cout << "カウンター！" << endl;
 			break;
 		case CharacterType::mage:
+			defendingFaction.reducePower(attackingCharacter.getAttackPower() * 2);
 			cout << "クリティカル！" << endl;
 			break;
 		case CharacterType::summoner:
@@ -105,13 +108,16 @@ void battleAction(Faction& allyFaction,Faction& enemyFaction,Character& allyChar
 
 int main()
 {
-	vector<unique_ptr<Character>> characters;
-	characters.push_back(make_unique<Swordsman>("Kensi", 100, 20));
-	characters.push_back(make_unique<Mage>("Luna", 80, 25));
-	characters.push_back(make_unique<Summoner>("Zara", 70, 15));
+	Faction allyFaction("味方", 300);
+	Faction enemyFaction("敵", 300);
 
-	for (auto& c : characters)
-	{
-		c -> attack(*characters[0]);
-	}
+	allyFaction.addMember(make_unique<Swordsman>("味方の剣士", 40));
+	allyFaction.addMember(make_unique<Mage>("味方の魔法使い", 35));
+	allyFaction.addMember(make_unique<Summoner>("味方の召喚士", 25));
+
+	enemyFaction.addMember(make_unique<Swordsman>("敵の剣士", 40));
+	enemyFaction.addMember(make_unique<Mage>("敵の魔法使い", 35));
+	enemyFaction.addMember(make_unique<Summoner>("敵の召喚士", 25));
+
+	return 0;
 }

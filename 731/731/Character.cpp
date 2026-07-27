@@ -12,11 +12,6 @@ CharacterType Character::getType() const
 	return type;
 }
 
-int Faction::getPower() const
-{
-	return 0;
-}
-
 string Character::getName() const
 {
 	return name;
