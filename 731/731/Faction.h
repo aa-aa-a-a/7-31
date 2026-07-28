@@ -13,7 +13,8 @@ protected:
 	vector<unique_ptr<Character>>members;
 public:
 	Faction(string n, int p);
-
+	Character& getMember(int index);
+	int getMemberCount() const;
 	void reducePower(int amount);
 	bool isDefeated() const;
 	int getPower() const;

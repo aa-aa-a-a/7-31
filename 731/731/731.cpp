@@ -2,6 +2,7 @@
 #include<string>
 #include<memory>
 #include <vector>
+#include <random>
 #include"Character.h"
 #include "Swordsman.h"
 #include "Mage.h"
@@ -118,6 +119,8 @@ int main()
 	enemyFaction.addMember(make_unique<Swordsman>("敵の剣士", 40));
 	enemyFaction.addMember(make_unique<Mage>("敵の魔法使い", 35));
 	enemyFaction.addMember(make_unique<Summoner>("敵の召喚士", 25));
+
+	cout << allyFaction.getMember(0).getName() << endl;
 
 	return 0;
 }
