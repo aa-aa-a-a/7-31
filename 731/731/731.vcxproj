@@ -124,6 +124,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="731.cpp" />
+    <ClCompile Include="Battle.cpp" />
     <ClCompile Include="Character.cpp" />
     <ClCompile Include="Faction.cpp" />
     <ClCompile Include="Mage.cpp" />
@@ -131,6 +132,7 @@
     <ClCompile Include="Swordsman.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Battle.h" />
     <ClInclude Include="Character.h" />
     <ClInclude Include="Faction.h" />
     <ClInclude Include="Mage.h" />
