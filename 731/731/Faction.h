@@ -14,7 +14,7 @@ protected:
 public:
 	Faction(string n, int p);
 	Character& getMember(int index);
-	int getMemberCount() const;
+	size_t getMemberCount() const;
 	void reducePower(int amount);
 	bool isDefeated() const;
 	int getPower() const;

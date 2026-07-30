@@ -3,12 +3,32 @@
   "WorkspaceRootPath": "C:\\c\u002B\u002B\\7-31\\731\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Character.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Character.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\731.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\731.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Faction.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Faction.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Faction.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Faction.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Character.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Character.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Mage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Mage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Swordsman.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Swordsman.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Character.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Character.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Battle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -23,32 +43,12 @@
       "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Mage.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Faction.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Faction.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Character.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Character.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Faction.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Faction.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Summoner.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Summoner.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Summoner.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Summoner.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Mage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Mage.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Swordsman.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|solutionrelative:731\\Swordsman.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{3DBF94D1-6D2F-4B69-A8CD-BE7353832F63}|731\\731.vcxproj|C:\\c\u002B\u002B\\7-31\\731\\731\\Swordsman.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -65,37 +65,114 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
+              "Title": "Mage.cpp",
+              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Mage.cpp",
+              "RelativeDocumentMoniker": "731\\Mage.cpp",
+              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Mage.cpp",
+              "RelativeToolTip": "731\\Mage.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-23T11:38:42.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "731.cpp",
               "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\731.cpp",
               "RelativeDocumentMoniker": "731\\731.cpp",
               "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\731.cpp",
               "RelativeToolTip": "731\\731.cpp",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwBEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-07-18T07:56:13.024Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Mage.h",
-              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Mage.h",
-              "RelativeDocumentMoniker": "731\\Mage.h",
-              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Mage.h",
-              "RelativeToolTip": "731\\Mage.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Faction.cpp",
+              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Faction.cpp",
+              "RelativeDocumentMoniker": "731\\Faction.cpp",
+              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Faction.cpp",
+              "RelativeToolTip": "731\\Faction.cpp",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-25T07:50:59.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Character.h",
+              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Character.h",
+              "RelativeDocumentMoniker": "731\\Character.h",
+              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Character.h",
+              "RelativeToolTip": "731\\Character.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-07-23T11:36:37.261Z",
+              "WhenOpened": "2026-07-21T13:09:07.928Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "Faction.h",
+              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Faction.h",
+              "RelativeDocumentMoniker": "731\\Faction.h",
+              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Faction.h",
+              "RelativeToolTip": "731\\Faction.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-07-25T07:51:05.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Swordsman.cpp",
+              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Swordsman.cpp",
+              "RelativeDocumentMoniker": "731\\Swordsman.cpp",
+              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Swordsman.cpp",
+              "RelativeToolTip": "731\\Swordsman.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-23T11:32:20.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Character.cpp",
+              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Character.cpp",
+              "RelativeDocumentMoniker": "731\\Character.cpp",
+              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Character.cpp",
+              "RelativeToolTip": "731\\Character.cpp",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowBoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-21T13:08:34.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Battle.cpp",
+              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Battle.cpp",
+              "RelativeDocumentMoniker": "731\\Battle.cpp",
+              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Battle.cpp",
+              "RelativeToolTip": "731\\Battle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-29T11:11:53.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "Battle.h",
               "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Battle.h",
               "RelativeDocumentMoniker": "731\\Battle.h",
@@ -108,71 +185,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Battle.cpp",
-              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Battle.cpp",
-              "RelativeDocumentMoniker": "731\\Battle.cpp",
-              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Battle.cpp",
-              "RelativeToolTip": "731\\Battle.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-07-29T11:11:53.375Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Character.cpp",
-              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Character.cpp",
-              "RelativeDocumentMoniker": "731\\Character.cpp",
-              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Character.cpp",
-              "RelativeToolTip": "731\\Character.cpp",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAiwBsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-07-21T13:08:34.704Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Faction.h",
-              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Faction.h",
-              "RelativeDocumentMoniker": "731\\Faction.h",
-              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Faction.h",
-              "RelativeToolTip": "731\\Faction.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "Mage.h",
+              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Mage.h",
+              "RelativeDocumentMoniker": "731\\Mage.h",
+              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Mage.h",
+              "RelativeToolTip": "731\\Mage.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-07-25T07:51:05.885Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-07-23T11:36:37.261Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Character.h",
-              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Character.h",
-              "RelativeDocumentMoniker": "731\\Character.h",
-              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Character.h",
-              "RelativeToolTip": "731\\Character.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-07-21T13:09:07.928Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Faction.cpp",
-              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Faction.cpp",
-              "RelativeDocumentMoniker": "731\\Faction.cpp",
-              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Faction.cpp",
-              "RelativeToolTip": "731\\Faction.cpp",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-07-25T07:50:59.341Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 10,
               "Title": "Summoner.cpp",
               "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Summoner.cpp",
               "RelativeDocumentMoniker": "731\\Summoner.cpp",
@@ -184,7 +209,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 11,
               "Title": "Summoner.h",
               "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Summoner.h",
               "RelativeDocumentMoniker": "731\\Summoner.h",
@@ -193,30 +218,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-07-23T11:36:50.492Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Mage.cpp",
-              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Mage.cpp",
-              "RelativeDocumentMoniker": "731\\Mage.cpp",
-              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Mage.cpp",
-              "RelativeToolTip": "731\\Mage.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-07-23T11:38:42.406Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Swordsman.cpp",
-              "DocumentMoniker": "C:\\c\u002B\u002B\\7-31\\731\\731\\Swordsman.cpp",
-              "RelativeDocumentMoniker": "731\\Swordsman.cpp",
-              "ToolTip": "C:\\c\u002B\u002B\\7-31\\731\\731\\Swordsman.cpp",
-              "RelativeToolTip": "731\\Swordsman.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-07-23T11:32:20.032Z"
             },
             {
               "$type": "Document",

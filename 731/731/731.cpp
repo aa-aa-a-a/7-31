@@ -22,13 +22,13 @@ int main()
 	Faction enemyFaction("敵", 300);
 
 	//味方のステータス
-	allyFaction.addMember(make_unique<Swordsman>("味方の剣士", 40));
-	allyFaction.addMember(make_unique<Mage>("味方の魔法使い", 35));
-	allyFaction.addMember(make_unique<Summoner>("味方の召喚士", 25));
+	allyFaction.addMember(unique_ptr<Character>(new Swordsman("味方の剣士", 40)));
+	allyFaction.addMember(unique_ptr<Character>(new Mage("味方の魔法使い", 35)));
+	allyFaction.addMember(unique_ptr<Character>(new Summoner("味方の召喚士", 25)));
 	//敵のステータス
-	enemyFaction.addMember(make_unique<Swordsman>("敵の剣士", 40));
-	enemyFaction.addMember(make_unique<Mage>("敵の魔法使い", 35));
-	enemyFaction.addMember(make_unique<Summoner>("敵の召喚士", 25));
+	enemyFaction.addMember(unique_ptr<Character>(new Swordsman("敵の剣士", 40)));
+	enemyFaction.addMember(unique_ptr<Character>(new Mage("敵の魔法使い", 35)));
+	enemyFaction.addMember(unique_ptr<Character>(new Summoner("敵の召喚士", 25)));
 
 	int turn = 1;
 

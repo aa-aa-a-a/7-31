@@ -22,13 +22,13 @@ void Faction::addMember(unique_ptr<Character>c)
 {
 	members.push_back(move(c));
 }
-// Faction.cpp ‚É’Ç‰Á
+
 Character& Faction::getMember(int index)
 {
 	return *members[index];
 }
 
-int Faction::getMemberCount() const
+size_t Faction::getMemberCount() const
 {
 	return members.size();
 }
