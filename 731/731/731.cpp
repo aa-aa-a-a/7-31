@@ -30,6 +30,7 @@ int main()
 	enemyFaction.addMember(unique_ptr<Character>(new Mage("敵の魔法使い", 35)));
 	enemyFaction.addMember(unique_ptr<Character>(new Summoner("敵の召喚士", 25)));
 
+	//ゲームのメインループ
 	int turn = 1;
 
 	while (!allyFaction.isDefeated() && !enemyFaction.isDefeated())
@@ -45,16 +46,19 @@ int main()
 
         int enemyIndex = rand() % 3;
 		Action enemyAction = (rand() % 2 == 0) ? Action::Attack : Action::Defense;
-
+		
+		// 選択されたキャラクターと行動を表示
      	cout << allyFaction.getMember(allyIndex).getName() << endl;
      	cout << enemyFaction.getMember(enemyIndex).getName() << endl;
 
 		battleAction(allyFaction, enemyFaction, allyFaction.getMember(allyIndex), enemyFaction.getMember(enemyIndex), static_cast<Action>(allyActionInput), enemyAction);
 
+		// 戦力の表示
 		cout << "味方の戦力: " << allyFaction.getPower() << endl;
 		cout << "敵の戦力: " << enemyFaction.getPower() << endl;
 		cout << endl;
 
+		// ターン数を増やす
 		turn++;
 	}
 
