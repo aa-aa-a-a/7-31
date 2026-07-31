@@ -1,6 +1,7 @@
 #include "Battle.h"
 #include <iostream>
 
+using namespace std;
 
 void AttackDefense(Faction& attackingFaction, Faction& defendingFaction, Character& attackingCharacter, Character& defendingCharacter)
 {
@@ -12,15 +13,15 @@ void AttackDefense(Faction& attackingFaction, Faction& defendingFaction, Charact
 		switch (defenderType)
 		{
 		case CharacterType::swordsman:
-			std::cout << "ドロー！" << std::endl;
+			cout << "ドロー！" << endl;
 			break;
 		case CharacterType::mage:
 			attackingFaction.reducePower(attackingCharacter.getAttackPower() * 2);
-			std::cout << "カウンター！" << std::endl;
+			cout << "カウンター！" << endl;
 			break;
 		case CharacterType::summoner:
 			defendingFaction.reducePower(attackingCharacter.getAttackPower() * 2);
-			std::cout << "クリティカル！" << std::endl;
+			cout << "クリティカル！" << endl;
 			break;
 		}
 		break;
@@ -29,14 +30,14 @@ void AttackDefense(Faction& attackingFaction, Faction& defendingFaction, Charact
 		{
 		case CharacterType::swordsman:
 			defendingFaction.reducePower(attackingCharacter.getAttackPower() * 2);
-			std::cout << "クリティカル！" << std::endl;
+			cout << "クリティカル！" << endl;
 			break;
 		case CharacterType::mage:
-			std::cout << "ドロー！" << std::endl;
+			cout << "ドロー！" << endl;
 			break;
 		case CharacterType::summoner:
 			attackingFaction.reducePower(attackingCharacter.getAttackPower() * 2);
-			std::cout << "カウンター！" << std::endl;
+			cout << "カウンター！" << endl;
 			break;
 		}
 		break;
@@ -45,19 +46,19 @@ void AttackDefense(Faction& attackingFaction, Faction& defendingFaction, Charact
 		{
 		case CharacterType::swordsman:
 			defendingFaction.reducePower(attackingCharacter.getAttackPower() * 2);
-			std::cout << "クリティカル！" << std::endl;
+			cout << "カウンター！" << endl;
 			break;
 		case CharacterType::mage:
 			defendingFaction.reducePower(attackingCharacter.getAttackPower() * 2);
-			std::cout << "クリティカル！" << std::endl;
+			cout << "クリティカル！" << endl;
 			break;
 		case CharacterType::summoner:
-			std::cout << "ドロー！" << std::endl;
+			cout << "ドロー！" << endl;
 			break;
 		}
 		break;
 	default:
-		std::cout << "未知のキャラクタータイプです。" << std::endl;
+		cout << "未知のキャラクタータイプです。" << endl;
 		break;
 	}
 }
