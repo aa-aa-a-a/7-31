@@ -20,7 +20,7 @@ public:
 	//	所属キャラクターへアクセス
 	Character& getMember(int index);
 	size_t getMemberCount() const;
-	//戦力の減少　確認
+	//戦力の減少　確認　Battleクラスで使用
 	void reducePower(int amount);
 	bool isDefeated() const;
 	int getPower() const;
